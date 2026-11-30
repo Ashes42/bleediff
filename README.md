@@ -400,5 +400,4 @@ Local run directories (`runs/`), model files and per-run sidecars are git-ignore
 
 ## Git identity and license
 
-The repository is configured with a repo-local, non-personal author (`bleediff <noreply@bleediff.invalid>`), and a test fails
-if a file contains a personal Gmail address. MIT license.
+MIT license.
